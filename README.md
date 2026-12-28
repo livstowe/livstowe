@@ -16,4 +16,4 @@ I explore new approaches to intelligent systems: how they learn, reason and work
 
 I develop prototypes and evaluate competing approaches through controlled, reproducible experiments. This research is separate from my work at Ping Identity.
 
-[Connect on LinkedIn ↗](https://www.linkedin.com/in/livstowe/)
+[Website ↗](https://livstowe.com/) · [Connect on LinkedIn ↗](https://www.linkedin.com/in/livstowe/)
